@@ -115,7 +115,7 @@ The analysis uses descriptive statistics, grouping, aggregation, sorting, and vi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MarketPulse.git
+git clone https://github.com/Mehak19206/MarketPulse.git
 cd MarketPulse
 ```
 
