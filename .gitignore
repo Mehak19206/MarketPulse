@@ -1,0 +1,7 @@
+data/*.xlsx
+data/*.xls
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
